@@ -7,17 +7,15 @@ Welcome to my GitHub profile! Here’s a little about me:
 - 📚 I'm passionate about **programming** and continually learning to improve my skills.  
 - 💻 Currently, I'm developing web applications using **Laravel**.  
 
-### 🚀 Skills & Tools  
-- **Programming Languages:** PHP, JavaScript  
-- **Frameworks:** Laravel  
-- **Web Development:** HTML, CSS, MySQL  ,Postgres, Reddis, React
+### 🛠 Tech Stack
+*   **Backend:** PHP (Laravel Ecosystem), MySQL, PostgreSQL, Redis
+*   **Frontend:** JavaScript/TypeScript, React, Next.js
+*   **Architecture & Best Practices:** SOLID, Design Patterns, Clean Code, RESTful API Design
 
-### 🌟 What Drives Me  
-I thrive on solving problems through code, exploring innovative solutions, and turning ideas into functional and efficient applications. Each project I take on is an opportunity to learn, grow, and make a positive impact.
-
-### 💡 Goals  
-- Build scalable and efficient web applications.  
-- Continuously improve and expand my skill set through challenging projects.  
+### 🚀 What I'm Focused On
+- Building scalable analytical CRMs and complex research management systems.
+- Turning complex business logic into maintainable, bug-free code.
+- Continuous learning: Constantly exploring new architecture patterns and performance optimization.
 
 ### 🌐 Connect With Me  
 Feel free to explore my repositories and reach out if you want to collaborate or discuss programming or technology.
